@@ -1,0 +1,49 @@
+name: zehne_aram
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shamsi_date: ^1.0.4
+
+  cupertino_icons: ^1.0.8
+  video_player: ^2.11.1
+  audioplayers: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/questions.json
+    - assets/data/results.json
+    - assets/data/anxiety_info.json
+    - assets/data/toolbox_info.json
+    - assets/data/thoughts_info.json
+    - assets/images/logo.png
+
+flutter_native_splash:
+  color: "#F5F7FB"
+  image: assets/images/logo.png
+  android: true
+  ios: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
