@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
+import 'screens/language_screen.dart';
 import 'screens/welcome_screen.dart';
 import '../constants/app_colors.dart';
 import 'services/language_service.dart';
@@ -43,13 +44,7 @@ class MyApp extends StatelessWidget {
           ),
         ),
       ),
-
-      home: AnimatedBuilder(
-        animation: LanguageService.instance,
-        builder: (_, __) {
-          return const WelcomeScreen();
-        },
-      ),
+      home: const LanguageScreen(),
     );
   }
 }

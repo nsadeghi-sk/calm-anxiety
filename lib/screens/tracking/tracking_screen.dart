@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'tracking_input_screen.dart';
 import 'tracking_history_screen.dart';
 import 'tracking_explanation_screen.dart';
+import '../../services/app_text.dart';
 
 class TrackingScreen extends StatefulWidget {
   const TrackingScreen({super.key});
@@ -30,16 +31,16 @@ class _TrackingScreenState extends State<TrackingScreen>
   @override
   Widget build(BuildContext context) {
     return Directionality(
-      textDirection: TextDirection.rtl,
+      textDirection: AppText.direction,
       child: Scaffold(
         appBar: AppBar(
-          title: const Text('مدیریت اضطراب'),
+          title: Text(AppText.appTitle),
           bottom: TabBar(
             controller: _controller,
-            tabs: const [
-              Tab(text: 'ثبت'),
-              Tab(text: 'تاریخچه'),
-              Tab(text: 'توضیحات'),
+            tabs: [
+              Tab(text: AppText.tracking),
+              Tab(text: AppText.history),
+              Tab(text: AppText.explanation),
             ],
           ),
         ),
